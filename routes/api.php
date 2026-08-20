@@ -1,0 +1,127 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use Illuminate\Http\Request;
+use App\Http\Controllers\Api\AuthController;
+use App\Http\Controllers\Api\RoleController;
+use App\Http\Controllers\Api\PermissionController;
+use App\Http\Controllers\Api\UserController;
+use App\Http\Controllers\Api\DashboardController;
+use App\Http\Controllers\Api\TicketController;
+use App\Http\Controllers\Api\TicketCommentController;
+use App\Http\Controllers\Api\TicketAttachmentController;
+use App\Http\Controllers\Api\TicketWorklogController;
+use App\Http\Controllers\Api\TicketSurveyController;
+
+Route::get('/health', function () {
+    return response()->json([
+        'status' => 'OK',
+        'application' => 'Freshwork'
+    ]);
+});
+
+Route::middleware('auth:sanctum')->group(function () {
+
+    Route::get(
+        '/tickets/{ticketId}/comments',
+        [TicketCommentController::class, 'index']
+    );
+
+    Route::post(
+        '/tickets/{ticketId}/comments',
+        [TicketCommentController::class, 'store']
+    );
+
+
+
+});
+
+
+Route::put(
+    '/tickets/{id}/assign',
+    [TicketController::class, 'assign']
+);
+
+Route::middleware('auth:sanctum')->group(function () {
+
+    Route::get('/tickets', [TicketController::class, 'index']);
+    Route::post('/tickets', [TicketController::class, 'store']);
+    Route::get('/tickets/{id}', [TicketController::class, 'show']);
+    Route::put('/tickets/{id}', [TicketController::class, 'update']);
+        Route::post(
+    '/tickets/{ticketId}/survey',
+    [TicketSurveyController::class, 'store']
+);
+
+Route::get(
+    '/tickets/{ticketId}/survey',
+    [TicketSurveyController::class, 'show']
+);
+Route::get(
+    '/tickets/{ticketId}/worklogs',
+    [TicketWorklogController::class, 'index']
+);
+
+Route::post(
+    '/tickets/{ticketId}/worklogs',
+    [TicketWorklogController::class, 'store']
+);
+
+Route::get(
+    '/tickets/{ticketId}/attachments',
+    [TicketAttachmentController::class, 'index']
+);
+
+Route::post(
+    '/tickets/{ticketId}/attachments',
+    [TicketAttachmentController::class, 'store']
+);
+
+Route::get('/debug-token', function (Request $request) {
+    return [
+        'bearer' => $request->bearerToken(),
+        'user' => $request->user(),
+    ];
+});
+
+
+});
+
+
+
+
+Route::middleware('auth:sanctum')->group(function () {
+
+    Route::get('/dashboard', [DashboardController::class, 'index']);
+
+});
+
+Route::middleware('auth:sanctum')->group(function () {
+
+    Route::get('/users', [UserController::class, 'index']);
+
+});
+
+
+
+Route::middleware('auth:sanctum')->group(function () {
+
+    Route::get('/roles', [RoleController::class, 'index']);
+
+    Route::get('/permissions', [PermissionController::class, 'index']);
+
+});
+
+Route::prefix('auth')->group(function () {
+
+    Route::post('/login', [AuthController::class, 'login']);
+
+    Route::middleware('auth:sanctum')->group(function () {
+
+        Route::get('/me', [AuthController::class, 'me']);
+
+        Route::post('/logout', [AuthController::class, 'logout']);
+
+    });
+
+});
