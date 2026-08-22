@@ -12,6 +12,10 @@ use App\Http\Controllers\Api\TicketCommentController;
 use App\Http\Controllers\Api\TicketAttachmentController;
 use App\Http\Controllers\Api\TicketWorklogController;
 use App\Http\Controllers\Api\TicketSurveyController;
+use App\Models\TicketCategory;
+use App\Http\Controllers\Api\TicketCategoryController;
+use App\Http\Controllers\Api\DepartmentController;
+
 
 Route::get('/health', function () {
     return response()->json([
@@ -19,6 +23,24 @@ Route::get('/health', function () {
         'application' => 'Freshwork'
     ]);
 });
+
+
+
+
+Route::middleware('auth:sanctum')->group(function () {
+    Route::get('/departments', [DepartmentController::class, 'index']);
+    Route::post('/departments', [DepartmentController::class, 'store']);
+    Route::get('/departments/{id}', [DepartmentController::class, 'show']);
+    Route::put('/departments/{id}', [DepartmentController::class, 'update']);
+    Route::delete('/departments/{id}', [DepartmentController::class, 'destroy']);
+});
+
+
+Route::get('/ticket-categories', [TicketCategoryController::class, 'index']);
+Route::get('/ticket-categories/list-all', [TicketCategoryController::class, 'listAll']);
+Route::post('/ticket-categories', [TicketCategoryController::class, 'store']);
+Route::put('/ticket-categories/{id}', [TicketCategoryController::class, 'update']);
+Route::delete('/ticket-categories/{id}', [TicketCategoryController::class, 'destroy']);
 
 Route::middleware('auth:sanctum')->group(function () {
 

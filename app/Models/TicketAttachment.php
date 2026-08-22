@@ -24,4 +24,9 @@ public function user()
         'uploaded_by'
     );
 }
+
+public function attachments()
+{
+    return $this->hasMany(TicketAttachment::class, 'ticket_id');
+}
 }
