@@ -28,4 +28,8 @@ class TicketCategory extends Model
     {
         return $this->belongsTo(TicketCategory::class, 'parent_id');
     }
+    public function fields()
+    {
+        return $this->hasMany(CategoryField::class, 'category_id')->orderBy('order_index', 'asc');
+    }
 }

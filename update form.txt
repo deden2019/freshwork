@@ -1,0 +1,56 @@
+SELECT id, name FROM ticket_categories WHERE name ILIKE '%Perbaikan Data Tarik%';
+
+
+INSERT INTO category_fields (category_id, field_label, field_name, field_type, options, is_required, order_index)
+VALUES 
+(18, 'Nomor Registrasi', 'nomor_registrasi', 'text', NULL, true, 1);
+
+
+INSERT INTO category_fields
+👉 "Tolong tambahkan satu data baru ke dalam tabel daftar kolom formulir (category_fields)."
+
+(category_id, field_label, field_name, field_type, options, is_required, order_index)
+👉 "Ini adalah daftar judul informasi/informasi apa saja yang mau kita atur untuk kolom baru tersebut."
+
+VALUES
+👉 "Dan ini adalah isinya:"
+
+18 (category_id): Kolom ini khusus dibuat untuk kategori layanan dengan ID nomor 18 (misalnya: Perbaikan Data Tarik).
+
+'Nomor Registrasi' (field_label): Label/Teks yang nanti akan terlihat oleh pengguna di layar (di atas kotaknya).
+
+'nomor_registrasi' (field_name): Kode/Nama rahasia kolom ini yang dipakai oleh sistem Laravel dan Database untuk menyimpan data.
+
+'text' (field_type): Tipe kotaknya adalah teks biasa (kotak isian satu baris).
+
+NULL (options): Tidak ada pilihan dropdown (karena isian teks, bukan pilihan menu).
+
+true (is_required): Wajib diisi (Ya). Pengguna tidak bisa kirim tiket kalau kolom ini dikosongkan.
+
+1 (order_index): Urutan tampilnya. Angka 1 berarti kolom ini ditaruh di paling atas (urutan pertama) dari kolom-kolom khusus lainnya.
+
+
+
+Untuk field yang memerlukan dropdown (pilihan menu), perbedaannya hanya ada pada 2 hal:
+
+field_type diisi dengan 'select'.
+
+options diisi dengan daftar pilihan yang ditulis dalam bentuk teks JSON Array (contoh: '["Pilihan A", "Pilihan B", "Pilihan C"]').
+
+Contoh Kasus
+Misalkan untuk kategori Perbaikan Data Tarik (ID: 26), kamu ingin menambahkan field dropdown Jenis Data dengan pilihan: Kasir, Farmasi, Rawat Jalan, dan Rawat Inap.
+
+Query SQL-nya adalah:
+
+
+INSERT INTO category_fields (category_id, field_label, field_name, field_type, options, is_required, order_index)
+VALUES 
+(26, 'Jenis Data', 'jenis_data', 'select', '["Kasir", "Farmasi", "Rawat Jalan", "Rawat Inap"]', true, 2);
+
+Penjelasan Perubahan SQL-nya:
+'select' (field_type): Memberitahu frontend Next.js untuk merender komponen <select> (dropdown menu), bukan <input type="text">.
+
+'["Kasir", "Farmasi", "Rawat Jalan", "Rawat Inap"]' (options): Daftar pilihan yang akan muncul di dalam dropdown. Penulisannya wajib menggunakan tanda kurung siku [...] dan petik dua " di tiap pilihannya.
+
+2 (order_index): Urutan ke-2 (akan tampil di bawah field Nomor Registrasi yang urutan ke-1).
+

@@ -15,7 +15,7 @@ use App\Http\Controllers\Api\TicketSurveyController;
 use App\Models\TicketCategory;
 use App\Http\Controllers\Api\TicketCategoryController;
 use App\Http\Controllers\Api\DepartmentController;
-
+use App\Http\Controllers\Api\SlaController;
 
 Route::get('/health', function () {
     return response()->json([
@@ -35,13 +35,15 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::delete('/departments/{id}', [DepartmentController::class, 'destroy']);
 });
 
-
 Route::get('/ticket-categories', [TicketCategoryController::class, 'index']);
 Route::get('/ticket-categories/list-all', [TicketCategoryController::class, 'listAll']);
+Route::post('/slas', [SlaController::class, 'store']);
+// === TAMBAHKAN BARIS INI ===
+Route::get('/ticket-categories/{categoryId}/fields', [TicketCategoryController::class, 'getFields']);
+
 Route::post('/ticket-categories', [TicketCategoryController::class, 'store']);
 Route::put('/ticket-categories/{id}', [TicketCategoryController::class, 'update']);
 Route::delete('/ticket-categories/{id}', [TicketCategoryController::class, 'destroy']);
-
 Route::middleware('auth:sanctum')->group(function () {
 
     Route::get(
@@ -121,9 +123,19 @@ Route::middleware('auth:sanctum')->group(function () {
 Route::middleware('auth:sanctum')->group(function () {
 
     Route::get('/users', [UserController::class, 'index']);
+    Route::post('/users', [UserController::class, 'store']);
+    Route::put('/users/{id}', [UserController::class, 'update']);
+    Route::delete('/users/{id}', [UserController::class, 'destroy']);
 
 });
 
+
+
+Route::middleware('auth:sanctum')->group(function () {
+    // SLA Management Routes
+    Route::get('/slas', [SlaController::class, 'index']);
+    Route::put('/slas/{id}', [SlaController::class, 'update']);
+});
 
 
 Route::middleware('auth:sanctum')->group(function () {

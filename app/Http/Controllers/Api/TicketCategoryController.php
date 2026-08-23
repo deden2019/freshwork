@@ -5,6 +5,8 @@ namespace App\Http\Controllers\Api;
 use App\Http\Controllers\Controller;
 use App\Models\TicketCategory;
 use Illuminate\Http\Request;
+use App\Models\CategoryField; // Pastikan import model ini di bagian atas
+
 
 class TicketCategoryController extends Controller
 {
@@ -65,4 +67,14 @@ class TicketCategoryController extends Controller
 
         return response()->json(['message' => 'Kategori berhasil dihapus']);
     }
+
+  
+public function getFields($categoryId)
+{
+    $fields = CategoryField::where('category_id', $categoryId)
+                ->orderBy('order_index', 'asc')
+                ->get();
+
+    return response()->json($fields);
+}
 }

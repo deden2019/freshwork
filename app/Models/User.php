@@ -27,9 +27,16 @@ class User extends Authenticatable
         'password_hash'
     ];
 
+    // Relasi ke Role
     public function role()
     {
-        return $this->belongsTo(Role::class);
+        return $this->belongsTo(Role::class, 'role_id');
+    }
+
+    // Relasi ke Department (WAJIB DITAMBAHKAN)
+    public function department()
+    {
+        return $this->belongsTo(Department::class, 'department_id');
     }
 
     /**

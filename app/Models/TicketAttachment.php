@@ -17,16 +17,16 @@ class TicketAttachment extends Model
         'uploaded_by',
         'created_at'
     ];
-public function user()
-{
-    return $this->belongsTo(
-        User::class,
-        'uploaded_by'
-    );
-}
 
-public function attachments()
-{
-    return $this->hasMany(TicketAttachment::class, 'ticket_id');
-}
+    // Relasi ke User yang mengunggah
+    public function user()
+    {
+        return $this->belongsTo(User::class, 'uploaded_by');
+    }
+
+    // Relasi ke Ticket (opsional tapi disarankan)
+    public function ticket()
+    {
+        return $this->belongsTo(Ticket::class, 'ticket_id');
+    }
 }

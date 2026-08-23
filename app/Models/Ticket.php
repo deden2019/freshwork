@@ -24,6 +24,8 @@ class Ticket extends Model
         'closed_at'
     ];
 
+    /* ================= RELASI BELONGS TO ================= */
+
     public function requester()
     {
         return $this->belongsTo(User::class, 'requester_id');
@@ -33,37 +35,47 @@ class Ticket extends Model
     {
         return $this->belongsTo(User::class, 'assigned_to');
     }
+
     public function status()
-{
-    return $this->belongsTo(
-        TicketStatus::class,
-        'status_id'
-    );
-}
+    {
+        return $this->belongsTo(TicketStatus::class, 'status_id');
+    }
 
-public function comments()
-{
-    return $this->hasMany(
-        TicketComment::class,
-        'ticket_id'
-    );
-}
+    // Opsi Tambahan: Relasi Group, Category, Priority (jika modelnya ada)
+    public function group()
+    {
+        return $this->belongsTo(Group::class, 'group_id');
+    }
 
-public function attachments()
-{
-    return $this->hasMany(
-        TicketAttachment::class,
-        'ticket_id'
-    );
-}
+    public function category()
+    {
+        return $this->belongsTo(Category::class, 'category_id');
+    }
 
-public function worklogs()
-{
-    return $this->hasMany(
-        TicketWorklog::class,
-        'ticket_id'
-    );
-}
+    public function priority()
+    {
+        return $this->belongsTo(Priority::class, 'priority_id');
+    }
 
+    /* ================= RELASI HAS MANY ================= */
 
+    public function comments()
+    {
+        return $this->hasMany(TicketComment::class, 'ticket_id');
+    }
+
+    public function attachments()
+    {
+        return $this->hasMany(TicketAttachment::class, 'ticket_id');
+    }
+
+    public function worklogs()
+    {
+        return $this->hasMany(TicketWorklog::class, 'ticket_id');
+    }
+
+    public function customFieldValues()
+    {
+        return $this->hasMany(TicketFieldValue::class, 'ticket_id')->with('field');
+    }
 }
