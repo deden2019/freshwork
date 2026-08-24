@@ -17,4 +17,10 @@ class TicketAssignmentHistory extends Model
         'assigned_by',
         'assigned_at'
     ];
+
+    // Tambahkan relasi ini
+    public function assignedBy()
+    {
+        return $this->belongsTo(User::class, 'assigned_by');
+    }
 }

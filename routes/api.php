@@ -16,6 +16,8 @@ use App\Models\TicketCategory;
 use App\Http\Controllers\Api\TicketCategoryController;
 use App\Http\Controllers\Api\DepartmentController;
 use App\Http\Controllers\Api\SlaController;
+use App\Http\Controllers\Api\TicketFieldController;
+use Illuminate\Support\Facades\DB;
 
 Route::get('/health', function () {
     return response()->json([
@@ -35,6 +37,14 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::delete('/departments/{id}', [DepartmentController::class, 'destroy']);
 });
 
+Route::get('/support-groups', function () {
+    return response()->json([
+        'status' => 'success',
+        'data'   => DB::table('support_groups')->select('id', 'group_name')->get()
+    ]);
+});
+
+
 Route::get('/ticket-categories', [TicketCategoryController::class, 'index']);
 Route::get('/ticket-categories/list-all', [TicketCategoryController::class, 'listAll']);
 Route::post('/slas', [SlaController::class, 'store']);
@@ -44,6 +54,11 @@ Route::get('/ticket-categories/{categoryId}/fields', [TicketCategoryController::
 Route::post('/ticket-categories', [TicketCategoryController::class, 'store']);
 Route::put('/ticket-categories/{id}', [TicketCategoryController::class, 'update']);
 Route::delete('/ticket-categories/{id}', [TicketCategoryController::class, 'destroy']);
+
+// === ROUTE TICKET FIELDS YANG KURANG ===
+Route::get('/ticket-fields', [TicketFieldController::class, 'index']);
+Route::post('/ticket-fields', [TicketFieldController::class, 'store']);
+
 Route::middleware('auth:sanctum')->group(function () {
 
     Route::get(

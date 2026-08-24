@@ -78,4 +78,13 @@ class Ticket extends Model
     {
         return $this->hasMany(TicketFieldValue::class, 'ticket_id')->with('field');
     }
+    public function statusHistories()
+    {
+        return $this->hasMany(TicketStatusHistory::class, 'ticket_id');
+    }
+
+    public function assignmentHistories()
+    {
+        return $this->hasMany(TicketAssignmentHistory::class, 'ticket_id');
+    }
 }
