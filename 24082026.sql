@@ -2,12 +2,12 @@
 -- PostgreSQL database dump
 --
 
-\restrict P1U4hfshpPSWIeXbyG9XLQAu1PB6uoUoMw7zM6Mv6JBu4s17wZEhufpbsgfEAog
+\restrict 8iPXTML4MJ45Jrg5zwqbZUWn7tQXLSwMWgpagc0tzYImTbd7cxaFbephf5TTGMu
 
 -- Dumped from database version 17.11
 -- Dumped by pg_dump version 17.11
 
--- Started on 2026-08-24 07:17:47
+-- Started on 2026-08-24 18:13:04
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -55,7 +55,7 @@ CREATE SEQUENCE public.asset_categories_id_seq
 ALTER SEQUENCE public.asset_categories_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5155 (class 0 OID 0)
+-- TOC entry 5156 (class 0 OID 0)
 -- Dependencies: 249
 -- Name: asset_categories_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -96,7 +96,7 @@ CREATE SEQUENCE public.asset_maintenances_id_seq
 ALTER SEQUENCE public.asset_maintenances_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5156 (class 0 OID 0)
+-- TOC entry 5157 (class 0 OID 0)
 -- Dependencies: 253
 -- Name: asset_maintenances_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -142,7 +142,7 @@ CREATE SEQUENCE public.assets_id_seq
 ALTER SEQUENCE public.assets_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5157 (class 0 OID 0)
+-- TOC entry 5158 (class 0 OID 0)
 -- Dependencies: 251
 -- Name: assets_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -185,7 +185,7 @@ CREATE SEQUENCE public.audit_logs_id_seq
 ALTER SEQUENCE public.audit_logs_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5158 (class 0 OID 0)
+-- TOC entry 5159 (class 0 OID 0)
 -- Dependencies: 261
 -- Name: audit_logs_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -230,7 +230,7 @@ CREATE SEQUENCE public.category_fields_id_seq
 ALTER SEQUENCE public.category_fields_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5159 (class 0 OID 0)
+-- TOC entry 5160 (class 0 OID 0)
 -- Dependencies: 270
 -- Name: category_fields_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -269,7 +269,7 @@ CREATE SEQUENCE public.departments_id_seq
 ALTER SEQUENCE public.departments_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5160 (class 0 OID 0)
+-- TOC entry 5161 (class 0 OID 0)
 -- Dependencies: 219
 -- Name: departments_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -310,7 +310,7 @@ CREATE SEQUENCE public.knowledge_articles_id_seq
 ALTER SEQUENCE public.knowledge_articles_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5161 (class 0 OID 0)
+-- TOC entry 5162 (class 0 OID 0)
 -- Dependencies: 255
 -- Name: knowledge_articles_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -349,7 +349,7 @@ CREATE SEQUENCE public.migrations_id_seq
 ALTER SEQUENCE public.migrations_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5162 (class 0 OID 0)
+-- TOC entry 5163 (class 0 OID 0)
 -- Dependencies: 266
 -- Name: migrations_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -390,7 +390,7 @@ CREATE SEQUENCE public.notifications_id_seq
 ALTER SEQUENCE public.notifications_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5163 (class 0 OID 0)
+-- TOC entry 5164 (class 0 OID 0)
 -- Dependencies: 257
 -- Name: notifications_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -428,7 +428,7 @@ CREATE SEQUENCE public.permissions_id_seq
 ALTER SEQUENCE public.permissions_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5164 (class 0 OID 0)
+-- TOC entry 5165 (class 0 OID 0)
 -- Dependencies: 263
 -- Name: permissions_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -473,7 +473,7 @@ CREATE SEQUENCE public.personal_access_tokens_id_seq
 ALTER SEQUENCE public.personal_access_tokens_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5165 (class 0 OID 0)
+-- TOC entry 5166 (class 0 OID 0)
 -- Dependencies: 268
 -- Name: personal_access_tokens_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -525,7 +525,7 @@ CREATE SEQUENCE public.roles_id_seq
 ALTER SEQUENCE public.roles_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5166 (class 0 OID 0)
+-- TOC entry 5167 (class 0 OID 0)
 -- Dependencies: 217
 -- Name: roles_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -565,7 +565,7 @@ CREATE SEQUENCE public.slas_id_seq
 ALTER SEQUENCE public.slas_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5167 (class 0 OID 0)
+-- TOC entry 5168 (class 0 OID 0)
 -- Dependencies: 245
 -- Name: slas_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -604,7 +604,7 @@ CREATE SEQUENCE public.support_group_members_id_seq
 ALTER SEQUENCE public.support_group_members_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5168 (class 0 OID 0)
+-- TOC entry 5169 (class 0 OID 0)
 -- Dependencies: 225
 -- Name: support_group_members_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -643,7 +643,7 @@ CREATE SEQUENCE public.support_groups_id_seq
 ALTER SEQUENCE public.support_groups_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5169 (class 0 OID 0)
+-- TOC entry 5170 (class 0 OID 0)
 -- Dependencies: 223
 -- Name: support_groups_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -684,7 +684,7 @@ CREATE SEQUENCE public.ticket_assignment_histories_id_seq
 ALTER SEQUENCE public.ticket_assignment_histories_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5170 (class 0 OID 0)
+-- TOC entry 5171 (class 0 OID 0)
 -- Dependencies: 241
 -- Name: ticket_assignment_histories_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -725,7 +725,7 @@ CREATE SEQUENCE public.ticket_attachments_id_seq
 ALTER SEQUENCE public.ticket_attachments_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5171 (class 0 OID 0)
+-- TOC entry 5172 (class 0 OID 0)
 -- Dependencies: 237
 -- Name: ticket_attachments_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -745,7 +745,8 @@ CREATE TABLE public.ticket_categories (
     parent_id bigint,
     icon character varying(255),
     created_at timestamp without time zone DEFAULT CURRENT_TIMESTAMP,
-    updated_at timestamp without time zone DEFAULT CURRENT_TIMESTAMP
+    updated_at timestamp without time zone DEFAULT CURRENT_TIMESTAMP,
+    support_group_id bigint
 );
 
 
@@ -767,7 +768,7 @@ CREATE SEQUENCE public.ticket_categories_id_seq
 ALTER SEQUENCE public.ticket_categories_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5172 (class 0 OID 0)
+-- TOC entry 5173 (class 0 OID 0)
 -- Dependencies: 227
 -- Name: ticket_categories_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -807,7 +808,7 @@ CREATE SEQUENCE public.ticket_comments_id_seq
 ALTER SEQUENCE public.ticket_comments_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5173 (class 0 OID 0)
+-- TOC entry 5174 (class 0 OID 0)
 -- Dependencies: 235
 -- Name: ticket_comments_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -848,7 +849,7 @@ CREATE SEQUENCE public.ticket_field_values_id_seq
 ALTER SEQUENCE public.ticket_field_values_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5174 (class 0 OID 0)
+-- TOC entry 5175 (class 0 OID 0)
 -- Dependencies: 272
 -- Name: ticket_field_values_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -887,7 +888,7 @@ CREATE SEQUENCE public.ticket_priorities_id_seq
 ALTER SEQUENCE public.ticket_priorities_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5175 (class 0 OID 0)
+-- TOC entry 5176 (class 0 OID 0)
 -- Dependencies: 229
 -- Name: ticket_priorities_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -907,7 +908,9 @@ CREATE TABLE public.ticket_slas (
     response_due timestamp without time zone,
     resolution_due timestamp without time zone,
     response_breached boolean DEFAULT false,
-    resolution_breached boolean DEFAULT false
+    resolution_breached boolean DEFAULT false,
+    created_at timestamp without time zone,
+    updated_at timestamp without time zone
 );
 
 
@@ -929,7 +932,7 @@ CREATE SEQUENCE public.ticket_slas_id_seq
 ALTER SEQUENCE public.ticket_slas_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5176 (class 0 OID 0)
+-- TOC entry 5177 (class 0 OID 0)
 -- Dependencies: 247
 -- Name: ticket_slas_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -970,7 +973,7 @@ CREATE SEQUENCE public.ticket_status_histories_id_seq
 ALTER SEQUENCE public.ticket_status_histories_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5177 (class 0 OID 0)
+-- TOC entry 5178 (class 0 OID 0)
 -- Dependencies: 239
 -- Name: ticket_status_histories_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -1007,7 +1010,7 @@ CREATE SEQUENCE public.ticket_statuses_id_seq
 ALTER SEQUENCE public.ticket_statuses_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5178 (class 0 OID 0)
+-- TOC entry 5179 (class 0 OID 0)
 -- Dependencies: 231
 -- Name: ticket_statuses_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -1048,7 +1051,7 @@ CREATE SEQUENCE public.ticket_surveys_id_seq
 ALTER SEQUENCE public.ticket_surveys_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5179 (class 0 OID 0)
+-- TOC entry 5180 (class 0 OID 0)
 -- Dependencies: 259
 -- Name: ticket_surveys_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -1089,7 +1092,7 @@ CREATE SEQUENCE public.ticket_worklogs_id_seq
 ALTER SEQUENCE public.ticket_worklogs_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5180 (class 0 OID 0)
+-- TOC entry 5181 (class 0 OID 0)
 -- Dependencies: 243
 -- Name: ticket_worklogs_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -1140,7 +1143,7 @@ CREATE SEQUENCE public.tickets_id_seq
 ALTER SEQUENCE public.tickets_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5181 (class 0 OID 0)
+-- TOC entry 5182 (class 0 OID 0)
 -- Dependencies: 233
 -- Name: tickets_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -1186,7 +1189,7 @@ CREATE SEQUENCE public.users_id_seq
 ALTER SEQUENCE public.users_id_seq OWNER TO postgres;
 
 --
--- TOC entry 5182 (class 0 OID 0)
+-- TOC entry 5183 (class 0 OID 0)
 -- Dependencies: 221
 -- Name: users_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
 --
@@ -1419,7 +1422,7 @@ ALTER TABLE ONLY public.users ALTER COLUMN id SET DEFAULT nextval('public.users_
 
 
 --
--- TOC entry 5126 (class 0 OID 17522)
+-- TOC entry 5127 (class 0 OID 17522)
 -- Dependencies: 250
 -- Data for Name: asset_categories; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1429,7 +1432,7 @@ COPY public.asset_categories (id, category_name, description) FROM stdin;
 
 
 --
--- TOC entry 5130 (class 0 OID 17554)
+-- TOC entry 5131 (class 0 OID 17554)
 -- Dependencies: 254
 -- Data for Name: asset_maintenances; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1439,7 +1442,7 @@ COPY public.asset_maintenances (id, asset_id, maintenance_type, cost, notes, mai
 
 
 --
--- TOC entry 5128 (class 0 OID 17532)
+-- TOC entry 5129 (class 0 OID 17532)
 -- Dependencies: 252
 -- Data for Name: assets; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1449,7 +1452,7 @@ COPY public.assets (id, asset_code, asset_name, category_id, serial_number, assi
 
 
 --
--- TOC entry 5138 (class 0 OID 17616)
+-- TOC entry 5139 (class 0 OID 17616)
 -- Dependencies: 262
 -- Data for Name: audit_logs; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1459,7 +1462,7 @@ COPY public.audit_logs (id, table_name, record_id, action, old_values, new_value
 
 
 --
--- TOC entry 5147 (class 0 OID 17685)
+-- TOC entry 5148 (class 0 OID 17685)
 -- Dependencies: 271
 -- Data for Name: category_fields; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1484,11 +1487,12 @@ COPY public.category_fields (id, category_id, field_label, field_name, field_typ
 23	13	Nomer Telepon	nomer_telepon	text	\N	t	5	\N	\N
 24	13	Tanggal Permintaan	tanggal_permintaan	date	\N	t	6	\N	\N
 25	26	Nomor Registrasi	nomor_registrasi	text	\N	t	1	\N	\N
+26	12	Jenis Media Sosial	jenis_media_sosial	text	\N	t	1	2026-08-24 00:39:05	2026-08-24 00:39:05
 \.
 
 
 --
--- TOC entry 5096 (class 0 OID 17250)
+-- TOC entry 5097 (class 0 OID 17250)
 -- Dependencies: 220
 -- Data for Name: departments; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1499,7 +1503,7 @@ COPY public.departments (id, name, description, created_at) FROM stdin;
 
 
 --
--- TOC entry 5132 (class 0 OID 17568)
+-- TOC entry 5133 (class 0 OID 17568)
 -- Dependencies: 256
 -- Data for Name: knowledge_articles; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1509,7 +1513,7 @@ COPY public.knowledge_articles (id, title, content, author_id, is_published, cre
 
 
 --
--- TOC entry 5143 (class 0 OID 17657)
+-- TOC entry 5144 (class 0 OID 17657)
 -- Dependencies: 267
 -- Data for Name: migrations; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1519,7 +1523,7 @@ COPY public.migrations (id, migration, batch) FROM stdin;
 
 
 --
--- TOC entry 5134 (class 0 OID 17584)
+-- TOC entry 5135 (class 0 OID 17584)
 -- Dependencies: 258
 -- Data for Name: notifications; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1529,7 +1533,7 @@ COPY public.notifications (id, user_id, title, message, is_read, created_at) FRO
 
 
 --
--- TOC entry 5140 (class 0 OID 17631)
+-- TOC entry 5141 (class 0 OID 17631)
 -- Dependencies: 264
 -- Data for Name: permissions; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1550,19 +1554,20 @@ COPY public.permissions (id, name, description) FROM stdin;
 
 
 --
--- TOC entry 5145 (class 0 OID 17665)
+-- TOC entry 5146 (class 0 OID 17665)
 -- Dependencies: 269
 -- Data for Name: personal_access_tokens; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 COPY public.personal_access_tokens (id, tokenable_type, tokenable_id, name, token, abilities, last_used_at, expires_at, created_at, updated_at) FROM stdin;
 6	App\\Models\\User	2	auth-token	d78840349f81b0b3b1e18d5ccda9b55fccdc08d7a34adef71563d1fc9be4e48b	["*"]	\N	\N	2026-08-19 08:12:25	2026-08-19 08:12:25
-28	App\\Models\\User	3	auth-token	9b9444ac5e6027443ed00127625bc63c002bdb86e2a1ce0d19a6047af78d9c0d	["*"]	2026-08-23 08:35:42	\N	2026-08-23 07:36:16	2026-08-23 08:35:42
+29	App\\Models\\User	4	auth-token	574fb68bf0a5f06a1e1a2d34625ce63f3026da1bdf9293c6652c14ed3b41ed82	["*"]	2026-08-24 03:36:25	\N	2026-08-24 03:27:55	2026-08-24 03:36:25
 7	App\\Models\\User	2	auth-token	5ca407957b097a02e2a58e6ce518c72a959616a0db5cce42bb9551cbb77abb5c	["*"]	2026-08-20 12:28:15	\N	2026-08-19 10:50:47	2026-08-20 12:28:15
 13	App\\Models\\User	3	auth-token	59deee4390de2ff54c389a43bc4cdf5fe1e772dbacb17c9a61d87ba92b621eef	["*"]	2026-08-21 22:34:52	\N	2026-08-21 22:28:27	2026-08-21 22:34:52
 19	App\\Models\\User	3	auth-token	190a37330fb02bdbef1c49713b6863ae50cca59834b28e1955d792be93e88cf0	["*"]	2026-08-22 15:01:47	\N	2026-08-22 14:17:29	2026-08-22 15:01:47
 22	App\\Models\\User	4	auth-token	54beb2aff4d2639451e03758d399a39b8f90070aea4690de6bdf1b67dec31fba	["*"]	2026-08-23 03:12:21	\N	2026-08-23 02:57:55	2026-08-23 03:12:21
 15	App\\Models\\User	3	auth-token	d0f01236d43866d653cce61ef3f151bfa328e256ca4a8943d78e2fff03a7d94d	["*"]	2026-08-22 00:46:57	\N	2026-08-21 22:37:16	2026-08-22 00:46:57
+28	App\\Models\\User	3	auth-token	9b9444ac5e6027443ed00127625bc63c002bdb86e2a1ce0d19a6047af78d9c0d	["*"]	2026-08-24 03:18:06	\N	2026-08-23 07:36:16	2026-08-24 03:18:06
 25	App\\Models\\User	3	auth-token	62e83f8eddfdd5a5e934c3465dbf5985dd3096a795e86a4d30cb2a860d96ef43	["*"]	2026-08-23 07:33:43	\N	2026-08-23 07:28:10	2026-08-23 07:33:43
 14	App\\Models\\User	4	auth-token	15c22288cd2792049e413f4f0c871606c6b052b391aa977ef2c818a60792de59	["*"]	2026-08-21 22:36:53	\N	2026-08-21 22:35:42	2026-08-21 22:36:53
 8	App\\Models\\User	2	auth-token	5780375c298dd7afb5b8973c1e57b26284d93855de6874e63592a72a3263dc2f	["*"]	2026-08-21 00:29:14	\N	2026-08-20 12:13:07	2026-08-21 00:29:14
@@ -1579,11 +1584,23 @@ COPY public.personal_access_tokens (id, tokenable_type, tokenable_id, name, toke
 10	App\\Models\\User	2	auth-token	81793511a07c698960511a3c70fb2e2a53188325a3f66036210ace580b3e2dad	["*"]	2026-08-21 02:12:13	\N	2026-08-21 00:39:09	2026-08-21 02:12:13
 26	App\\Models\\User	3	auth-token	e85dee50d49cd92f5b822a686dae49a5705d5ebe29469d716269d79d6055b233	["*"]	2026-08-23 07:34:14	\N	2026-08-23 07:34:10	2026-08-23 07:34:14
 27	App\\Models\\User	4	auth-token	db8d4ce2091c7db5063c2ca6096ee5f04d939e5e2bba70e955ff3291a595a28e	["*"]	2026-08-23 07:34:43	\N	2026-08-23 07:34:39	2026-08-23 07:34:43
+40	App\\Models\\User	2	auth-token	8dced3ca87cd6789179563ea703335a0d4e7c2fe0264631618983cc5aa0890db	["*"]	2026-08-24 09:21:48	\N	2026-08-24 08:04:15	2026-08-24 09:21:48
+34	App\\Models\\User	6	auth-token	3946966bda6dea0c5967224b7491082323969de904cff45463c1547252626c1f	["*"]	2026-08-24 03:43:47	\N	2026-08-24 03:43:42	2026-08-24 03:43:47
+30	App\\Models\\User	3	auth-token	0287c2c81926faa1c21d11852b41f9252ecaecbdca2d502998fc0ff85e0c9fae	["*"]	2026-08-24 03:37:01	\N	2026-08-24 03:36:44	2026-08-24 03:37:01
+32	App\\Models\\User	6	auth-token	4cf7abcefa4590e8efecfe6b28551bf55aa5df0613e74250f470495beefa6023	["*"]	2026-08-24 03:42:10	\N	2026-08-24 03:41:21	2026-08-24 03:42:10
+31	App\\Models\\User	11	auth-token	83c7b278c8512a814a55ac921ce5d6c30ca19887c372918b8f5f9c1ca03ff2dd	["*"]	2026-08-24 03:40:56	\N	2026-08-24 03:37:48	2026-08-24 03:40:56
+37	App\\Models\\User	10	auth-token	6f2a9a8c6d3759b6074f245cfd96fe2417f4c799a029976bbdb76eb1be92d7e7	["*"]	2026-08-24 06:37:28	\N	2026-08-24 06:36:19	2026-08-24 06:37:28
+41	App\\Models\\User	10	auth-token	aa7a930bb7bfd8a2eec915e619ed41b115b559a1a6ec3c3c4b363f0dcf1782e5	["*"]	2026-08-24 09:22:27	\N	2026-08-24 09:22:06	2026-08-24 09:22:27
+35	App\\Models\\User	11	auth-token	244248a55cb7414c50a33757f5ac45e9942897ad6bb3919d3e96b1da1dd1d828	["*"]	2026-08-24 05:44:39	\N	2026-08-24 03:44:02	2026-08-24 05:44:39
+33	App\\Models\\User	4	auth-token	4daa2640ef2c6e4444b816a1cfddc9f41308e3e991bb8619b6d0ad82c07bfada	["*"]	2026-08-24 03:43:25	\N	2026-08-24 03:42:40	2026-08-24 03:43:25
+36	App\\Models\\User	2	auth-token	9afc6dcdb33d231da291d817a8d69bf79f29dba3880ca9109c80d2a1d0d763b5	["*"]	2026-08-24 06:35:12	\N	2026-08-24 06:35:10	2026-08-24 06:35:12
+39	App\\Models\\User	10	auth-token	326e58a4e2af33dd4fe08b589b0004c8baac3f076a66101918abc8d203c4e8a4	["*"]	2026-08-24 08:02:42	\N	2026-08-24 07:02:28	2026-08-24 08:02:42
+38	App\\Models\\User	11	auth-token	a9cfc071b7a49f1f7e825445c03d5431f276aedd71720ce9e7b94dfce129e10f	["*"]	2026-08-24 06:59:02	\N	2026-08-24 06:37:44	2026-08-24 06:59:02
 \.
 
 
 --
--- TOC entry 5141 (class 0 OID 17641)
+-- TOC entry 5142 (class 0 OID 17641)
 -- Dependencies: 265
 -- Data for Name: role_permissions; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1606,7 +1623,7 @@ COPY public.role_permissions (role_id, permission_id) FROM stdin;
 
 
 --
--- TOC entry 5094 (class 0 OID 17238)
+-- TOC entry 5095 (class 0 OID 17238)
 -- Dependencies: 218
 -- Data for Name: roles; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1621,7 +1638,7 @@ COPY public.roles (id, name, description, created_at) FROM stdin;
 
 
 --
--- TOC entry 5122 (class 0 OID 17495)
+-- TOC entry 5123 (class 0 OID 17495)
 -- Dependencies: 246
 -- Data for Name: slas; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1635,17 +1652,25 @@ COPY public.slas (id, name, response_time_minutes, resolution_time_minutes, crea
 
 
 --
--- TOC entry 5102 (class 0 OID 17294)
+-- TOC entry 5103 (class 0 OID 17294)
 -- Dependencies: 226
 -- Data for Name: support_group_members; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 COPY public.support_group_members (id, group_id, user_id, created_at) FROM stdin;
+1	2	2	2026-08-24 10:17:31.592918
+2	2	10	2026-08-24 10:17:31.592918
+3	2	11	2026-08-24 10:17:31.592918
+4	4	5	2026-08-24 10:17:31.592918
+5	4	6	2026-08-24 10:17:31.592918
+6	4	7	2026-08-24 10:17:31.592918
+7	4	8	2026-08-24 10:17:31.592918
+8	4	9	2026-08-24 10:17:31.592918
 \.
 
 
 --
--- TOC entry 5100 (class 0 OID 17284)
+-- TOC entry 5101 (class 0 OID 17284)
 -- Dependencies: 224
 -- Data for Name: support_groups; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1654,11 +1679,12 @@ COPY public.support_groups (id, group_name, description, created_at) FROM stdin;
 1	IT Helpdesk	General Helpdesk Support	2026-08-19 20:25:23.431026
 2	Infrastructure	Server and Infrastructure Team	2026-08-19 20:25:23.431026
 3	Network Team	Network Support Team	2026-08-19 20:25:23.431026
+4	Software & Application	Tim Penanganan Aplikasi, SIMRS, & Perbaikan Data	2026-08-24 08:07:46.86908
 \.
 
 
 --
--- TOC entry 5118 (class 0 OID 17447)
+-- TOC entry 5119 (class 0 OID 17447)
 -- Dependencies: 242
 -- Data for Name: ticket_assignment_histories; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1666,11 +1692,14 @@ COPY public.support_groups (id, group_name, description, created_at) FROM stdin;
 COPY public.ticket_assignment_histories (id, ticket_id, old_assignee, new_assignee, assigned_by, assigned_at) FROM stdin;
 1	2	\N	\N	\N	2026-08-19 13:59:46
 2	2	\N	2	\N	2026-08-19 13:59:59
+3	11	\N	10	10	2026-08-24 07:36:32
+4	10	\N	10	10	2026-08-24 07:37:42
+5	9	\N	10	10	2026-08-24 07:38:08
 \.
 
 
 --
--- TOC entry 5114 (class 0 OID 17399)
+-- TOC entry 5115 (class 0 OID 17399)
 -- Dependencies: 238
 -- Data for Name: ticket_attachments; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1686,32 +1715,32 @@ COPY public.ticket_attachments (id, ticket_id, file_name, file_path, uploaded_by
 
 
 --
--- TOC entry 5104 (class 0 OID 17312)
+-- TOC entry 5105 (class 0 OID 17312)
 -- Dependencies: 228
 -- Data for Name: ticket_categories; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
-COPY public.ticket_categories (id, name, description, parent_id, icon, created_at, updated_at) FROM stdin;
-11	ICT Operational	Layanan operasional harian IT	\N	\N	2026-08-22 21:29:19.66016	2026-08-22 21:29:19.66016
-12	Access Social Media	Akses ke sistem Pertamedika IHC	11	\N	2026-08-22 21:29:19.66016	2026-08-22 21:29:19.66016
-13	Akun Domain	Pembuatan & pengaturan akun domain	11	\N	2026-08-22 21:29:19.66016	2026-08-22 21:29:19.66016
-14	Reset MFA / Password	Permintaan reset password akun atau MFA	11	\N	2026-08-22 21:29:19.66016	2026-08-22 21:29:19.66016
-15	ICT Cyber Security	Open PORT , USB	\N	\N	2026-08-22 14:29:27	2026-08-22 14:29:27
-16	DNS	Penambahan / Perubahan DNS Record	15	\N	2026-08-22 14:30:48	2026-08-22 14:30:48
-17	Firewall	Firewall Access	15	\N	2026-08-22 14:31:11	2026-08-22 14:31:11
-18	Anti Virus	Anti Virus	15	\N	2026-08-22 14:31:33	2026-08-22 14:31:33
-19	P-Office	P-Office Pertamina	11	\N	2026-08-22 14:32:13	2026-08-22 14:32:13
-20	Link Meeting	Permintaan Link Teams	11	\N	2026-08-22 14:32:37	2026-08-22 14:32:37
-21	Support Event	Support Tenaga ICT Event	11	\N	2026-08-22 14:33:25	2026-08-22 14:33:25
-23	Printer	Perbaikan Printer	11	\N	2026-08-22 14:33:53	2026-08-22 14:33:53
-24	ICT Software	Team Aplikasi	\N	\N	2026-08-22 14:34:27	2026-08-22 14:34:27
-26	Perbaikan Data Tarik	Perbaikan Data Tarik Kasir	24	\N	2026-08-22 14:35:34	2026-08-22 14:35:34
-27	Peminjaman Laptop	Peminjaman Laptop ICT	11	\N	2026-08-22 22:13:06	2026-08-22 22:13:06
+COPY public.ticket_categories (id, name, description, parent_id, icon, created_at, updated_at, support_group_id) FROM stdin;
+12	Access Social Media	Akses ke sistem Pertamedika IHC	11	\N	2026-08-22 21:29:19.66016	2026-08-22 21:29:19.66016	\N
+13	Akun Domain	Pembuatan & pengaturan akun domain	11	\N	2026-08-22 21:29:19.66016	2026-08-22 21:29:19.66016	\N
+14	Reset MFA / Password	Permintaan reset password akun atau MFA	11	\N	2026-08-22 21:29:19.66016	2026-08-22 21:29:19.66016	\N
+16	DNS	Penambahan / Perubahan DNS Record	15	\N	2026-08-22 14:30:48	2026-08-22 14:30:48	\N
+17	Firewall	Firewall Access	15	\N	2026-08-22 14:31:11	2026-08-22 14:31:11	\N
+18	Anti Virus	Anti Virus	15	\N	2026-08-22 14:31:33	2026-08-22 14:31:33	\N
+19	P-Office	P-Office Pertamina	11	\N	2026-08-22 14:32:13	2026-08-22 14:32:13	\N
+20	Link Meeting	Permintaan Link Teams	11	\N	2026-08-22 14:32:37	2026-08-22 14:32:37	\N
+21	Support Event	Support Tenaga ICT Event	11	\N	2026-08-22 14:33:25	2026-08-22 14:33:25	\N
+23	Printer	Perbaikan Printer	11	\N	2026-08-22 14:33:53	2026-08-22 14:33:53	\N
+26	Perbaikan Data Tarik	Perbaikan Data Tarik Kasir	24	\N	2026-08-22 14:35:34	2026-08-22 14:35:34	\N
+27	Peminjaman Laptop	Peminjaman Laptop ICT	11	\N	2026-08-22 22:13:06	2026-08-22 22:13:06	\N
+11	ICT Operational	Layanan operasional harian IT	\N	\N	2026-08-22 21:29:19.66016	2026-08-22 21:29:19.66016	2
+15	ICT Cyber Security	Open PORT , USB	\N	\N	2026-08-22 14:29:27	2026-08-22 14:29:27	2
+24	ICT Software	Team Aplikasi	\N	\N	2026-08-22 14:34:27	2026-08-22 14:34:27	4
 \.
 
 
 --
--- TOC entry 5112 (class 0 OID 17379)
+-- TOC entry 5113 (class 0 OID 17379)
 -- Dependencies: 236
 -- Data for Name: ticket_comments; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1721,11 +1750,14 @@ COPY public.ticket_comments (id, ticket_id, user_id, comment, created_at) FROM s
 3	6	3	sudah bisa ya di lampiran	2026-08-21 22:37:44
 4	6	3	sudha bisa belum	2026-08-22 00:59:22
 5	7	3	saat ini sedang di proses dengan corporate untuk di lakukan reset password	2026-08-23 03:14:13
+6	13	10	sudah bisa	2026-08-24 07:31:14
+7	13	10	sudah bisa	2026-08-24 07:31:31
+8	11	10	sudah selesai	2026-08-24 07:36:46
 \.
 
 
 --
--- TOC entry 5149 (class 0 OID 17701)
+-- TOC entry 5150 (class 0 OID 17701)
 -- Dependencies: 273
 -- Data for Name: ticket_field_values; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1735,7 +1767,7 @@ COPY public.ticket_field_values (id, ticket_id, category_field_id, field_value, 
 
 
 --
--- TOC entry 5106 (class 0 OID 17321)
+-- TOC entry 5107 (class 0 OID 17321)
 -- Dependencies: 230
 -- Data for Name: ticket_priorities; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1753,33 +1785,47 @@ COPY public.ticket_priorities (id, name, response_time_minutes, resolution_time_
 
 
 --
--- TOC entry 5124 (class 0 OID 17503)
+-- TOC entry 5125 (class 0 OID 17503)
 -- Dependencies: 248
 -- Data for Name: ticket_slas; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
-COPY public.ticket_slas (id, ticket_id, sla_id, response_due, resolution_due, response_breached, resolution_breached) FROM stdin;
-1	3	1	2026-08-19 18:20:14	2026-08-20 14:20:14	f	f
-2	4	1	2026-08-20 16:33:36	2026-08-21 12:33:36	f	f
-3	5	1	2026-08-21 04:59:59	2026-08-22 00:59:59	f	f
-4	6	1	2026-08-22 02:36:37	2026-08-22 22:36:37	f	f
-5	7	1	2026-08-23 07:12:19	2026-08-24 03:12:19	f	f
+COPY public.ticket_slas (id, ticket_id, sla_id, response_due, resolution_due, response_breached, resolution_breached, created_at, updated_at) FROM stdin;
+1	3	1	2026-08-19 18:20:14	2026-08-20 14:20:14	f	f	\N	\N
+2	4	1	2026-08-20 16:33:36	2026-08-21 12:33:36	f	f	\N	\N
+3	5	1	2026-08-21 04:59:59	2026-08-22 00:59:59	f	f	\N	\N
+4	6	1	2026-08-22 02:36:37	2026-08-22 22:36:37	f	f	\N	\N
+5	7	1	2026-08-23 07:12:19	2026-08-24 03:12:19	f	f	\N	\N
+7	12	1	2026-08-24 07:36:22	2026-08-25 03:36:22	f	f	2026-08-24 03:36:22	2026-08-24 03:36:22
+8	13	2	2026-08-24 05:43:23	2026-08-24 15:43:23	f	f	2026-08-24 03:43:23	2026-08-24 07:33:18
+6	11	2	2026-08-24 05:35:44	2026-08-24 15:35:44	f	f	2026-08-24 03:35:44	2026-08-24 07:36:32
+9	10	2	2026-08-24 05:32:24	2026-08-24 15:32:24	f	f	\N	2026-08-24 07:37:42
+10	9	2	2026-08-24 05:31:11	2026-08-24 15:31:11	f	f	\N	2026-08-24 07:38:08
 \.
 
 
 --
--- TOC entry 5116 (class 0 OID 17419)
+-- TOC entry 5117 (class 0 OID 17419)
 -- Dependencies: 240
 -- Data for Name: ticket_status_histories; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 COPY public.ticket_status_histories (id, ticket_id, old_status_id, new_status_id, changed_by, changed_at) FROM stdin;
 1	2	1	2	2	2026-08-19 13:58:20
+2	13	\N	\N	10	2026-08-24 07:11:00
+3	13	\N	\N	10	2026-08-24 07:12:28
+4	13	\N	\N	10	2026-08-24 07:22:21
+5	13	4	3	10	2026-08-24 07:27:17
+6	13	3	4	10	2026-08-24 07:31:11
+7	13	4	5	10	2026-08-24 07:33:18
+8	11	1	4	10	2026-08-24 07:36:29
+9	10	1	2	10	2026-08-24 07:37:39
+10	9	1	3	10	2026-08-24 07:38:03
 \.
 
 
 --
--- TOC entry 5108 (class 0 OID 17328)
+-- TOC entry 5109 (class 0 OID 17328)
 -- Dependencies: 232
 -- Data for Name: ticket_statuses; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1799,7 +1845,7 @@ COPY public.ticket_statuses (id, name) FROM stdin;
 
 
 --
--- TOC entry 5136 (class 0 OID 17600)
+-- TOC entry 5137 (class 0 OID 17600)
 -- Dependencies: 260
 -- Data for Name: ticket_surveys; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1810,7 +1856,7 @@ COPY public.ticket_surveys (id, ticket_id, rating, comment, created_at) FROM std
 
 
 --
--- TOC entry 5120 (class 0 OID 17475)
+-- TOC entry 5121 (class 0 OID 17475)
 -- Dependencies: 244
 -- Data for Name: ticket_worklogs; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1822,7 +1868,7 @@ COPY public.ticket_worklogs (id, ticket_id, engineer_id, work_minutes, work_desc
 
 
 --
--- TOC entry 5110 (class 0 OID 17335)
+-- TOC entry 5111 (class 0 OID 17335)
 -- Dependencies: 234
 -- Data for Name: tickets; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1834,11 +1880,17 @@ COPY public.tickets (id, ticket_number, requester_id, assigned_to, group_id, cat
 6	TKT-1787351797	4	2	\N	\N	\N	3	minta tolong vpn aku	gak bisa buka remun	2026-08-21 22:36:37	\N	\N	\N	2026-08-21 22:36:37	2026-08-22 08:13:40
 7	TKT-1787454739	4	2	\N	19	\N	5	P-Office	tidak bisa login	2026-08-23 03:12:19	\N	\N	\N	2026-08-23 03:12:19	2026-08-23 04:09:59
 5	TKT-1787273999	2	2	\N	\N	\N	2	komputer minta ganti	gantikan	2026-08-21 00:59:59	\N	\N	\N	2026-08-21 00:59:59	2026-08-23 04:43:51
+8	TKT-1787542123	4	\N	2	12	1	1	Access Social Media	minta kan buka akses berikut	2026-08-24 03:28:43	\N	\N	\N	2026-08-24 03:28:43	2026-08-24 03:28:43
+12	TKT-1787542582	4	\N	4	26	1	1	Perbaikan Data Tarik	gnti kan ke cash	2026-08-24 03:36:22	\N	\N	\N	2026-08-24 03:36:22	2026-08-24 03:36:22
+13	TKT-1787543003	4	11	2	18	2	5	Anti Virus	Anti Virus	2026-08-24 03:43:23	\N	\N	\N	2026-08-24 03:43:23	2026-08-24 07:33:18
+11	TKT-1787542544	4	10	2	12	2	4	Access Social Media	buka kan akses	2026-08-24 03:35:44	2026-08-24 07:36:32	\N	\N	2026-08-24 03:35:44	2026-08-24 07:36:32
+10	TKT-1787542344	4	10	2	12	2	2	Access Social Media	minta buka kan	2026-08-24 03:32:24	2026-08-24 07:37:42	\N	\N	2026-08-24 03:32:24	2026-08-24 07:37:42
+9	TKT-1787542271	4	10	2	12	2	3	Access Social Media	minta kan buka akses berikut	2026-08-24 03:31:11	2026-08-24 07:38:08	\N	\N	2026-08-24 03:31:11	2026-08-24 07:38:08
 \.
 
 
 --
--- TOC entry 5098 (class 0 OID 17260)
+-- TOC entry 5099 (class 0 OID 17260)
 -- Dependencies: 222
 -- Data for Name: users; Type: TABLE DATA; Schema: public; Owner: postgres
 --
@@ -1847,11 +1899,18 @@ COPY public.users (id, employee_number, full_name, email, phone, password_hash, 
 2	EMP001	Muhammad Deden Saputra	admin@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	1	\N	t	2026-08-19 13:35:23.76724	2026-08-20 01:36:16
 3	EMP002	Engineer IT Test	agent@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	4	\N	t	2026-08-22 05:26:08.371595	2026-08-22 05:26:08.371595
 4	EMP003	User Biasa Test	user@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	5	\N	t	2026-08-22 05:26:08.371595	2026-08-22 05:26:08.371595
+5	\N	Deswita Maharani	deswita@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	4	\N	t	2026-08-24 10:15:43.344637	2026-08-24 10:15:43.344637
+6	\N	Nevia Sista	nevia@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	4	\N	t	2026-08-24 10:15:43.344637	2026-08-24 10:15:43.344637
+7	\N	Pratama Taufik Juliantono	pratama@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	4	\N	t	2026-08-24 10:15:43.344637	2026-08-24 10:15:43.344637
+8	\N	Ayomi	ayomi@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	4	\N	t	2026-08-24 10:15:43.344637	2026-08-24 10:15:43.344637
+9	\N	Indra Lukman	indra@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	4	\N	t	2026-08-24 10:15:43.344637	2026-08-24 10:15:43.344637
+10	\N	Kaharuddin	kaharuddin@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	4	\N	t	2026-08-24 10:15:43.344637	2026-08-24 10:15:43.344637
+11	\N	Rafli Ramadhansyah	rafli@freshwork.local	\N	$2y$12$8VKdxoEJt2PVhSMXZwldn.qfqjXp63B1p4lOZKXxkjc68PlPfqKcG	4	\N	t	2026-08-24 10:15:43.344637	2026-08-24 10:15:43.344637
 \.
 
 
 --
--- TOC entry 5183 (class 0 OID 0)
+-- TOC entry 5184 (class 0 OID 0)
 -- Dependencies: 249
 -- Name: asset_categories_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1860,7 +1919,7 @@ SELECT pg_catalog.setval('public.asset_categories_id_seq', 1, false);
 
 
 --
--- TOC entry 5184 (class 0 OID 0)
+-- TOC entry 5185 (class 0 OID 0)
 -- Dependencies: 253
 -- Name: asset_maintenances_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1869,7 +1928,7 @@ SELECT pg_catalog.setval('public.asset_maintenances_id_seq', 1, false);
 
 
 --
--- TOC entry 5185 (class 0 OID 0)
+-- TOC entry 5186 (class 0 OID 0)
 -- Dependencies: 251
 -- Name: assets_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1878,7 +1937,7 @@ SELECT pg_catalog.setval('public.assets_id_seq', 1, false);
 
 
 --
--- TOC entry 5186 (class 0 OID 0)
+-- TOC entry 5187 (class 0 OID 0)
 -- Dependencies: 261
 -- Name: audit_logs_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1887,16 +1946,16 @@ SELECT pg_catalog.setval('public.audit_logs_id_seq', 1, false);
 
 
 --
--- TOC entry 5187 (class 0 OID 0)
+-- TOC entry 5188 (class 0 OID 0)
 -- Dependencies: 270
 -- Name: category_fields_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public.category_fields_id_seq', 25, true);
+SELECT pg_catalog.setval('public.category_fields_id_seq', 26, true);
 
 
 --
--- TOC entry 5188 (class 0 OID 0)
+-- TOC entry 5189 (class 0 OID 0)
 -- Dependencies: 219
 -- Name: departments_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1905,7 +1964,7 @@ SELECT pg_catalog.setval('public.departments_id_seq', 1, true);
 
 
 --
--- TOC entry 5189 (class 0 OID 0)
+-- TOC entry 5190 (class 0 OID 0)
 -- Dependencies: 255
 -- Name: knowledge_articles_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1914,7 +1973,7 @@ SELECT pg_catalog.setval('public.knowledge_articles_id_seq', 1, false);
 
 
 --
--- TOC entry 5190 (class 0 OID 0)
+-- TOC entry 5191 (class 0 OID 0)
 -- Dependencies: 266
 -- Name: migrations_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1923,7 +1982,7 @@ SELECT pg_catalog.setval('public.migrations_id_seq', 1, false);
 
 
 --
--- TOC entry 5191 (class 0 OID 0)
+-- TOC entry 5192 (class 0 OID 0)
 -- Dependencies: 257
 -- Name: notifications_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1932,7 +1991,7 @@ SELECT pg_catalog.setval('public.notifications_id_seq', 1, false);
 
 
 --
--- TOC entry 5192 (class 0 OID 0)
+-- TOC entry 5193 (class 0 OID 0)
 -- Dependencies: 263
 -- Name: permissions_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1941,16 +2000,16 @@ SELECT pg_catalog.setval('public.permissions_id_seq', 11, true);
 
 
 --
--- TOC entry 5193 (class 0 OID 0)
+-- TOC entry 5194 (class 0 OID 0)
 -- Dependencies: 268
 -- Name: personal_access_tokens_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public.personal_access_tokens_id_seq', 28, true);
+SELECT pg_catalog.setval('public.personal_access_tokens_id_seq', 41, true);
 
 
 --
--- TOC entry 5194 (class 0 OID 0)
+-- TOC entry 5195 (class 0 OID 0)
 -- Dependencies: 217
 -- Name: roles_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1959,7 +2018,7 @@ SELECT pg_catalog.setval('public.roles_id_seq', 5, true);
 
 
 --
--- TOC entry 5195 (class 0 OID 0)
+-- TOC entry 5196 (class 0 OID 0)
 -- Dependencies: 245
 -- Name: slas_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -1968,34 +2027,34 @@ SELECT pg_catalog.setval('public.slas_id_seq', 8, true);
 
 
 --
--- TOC entry 5196 (class 0 OID 0)
+-- TOC entry 5197 (class 0 OID 0)
 -- Dependencies: 225
 -- Name: support_group_members_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public.support_group_members_id_seq', 1, false);
-
-
---
--- TOC entry 5197 (class 0 OID 0)
--- Dependencies: 223
--- Name: support_groups_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
---
-
-SELECT pg_catalog.setval('public.support_groups_id_seq', 3, true);
+SELECT pg_catalog.setval('public.support_group_members_id_seq', 8, true);
 
 
 --
 -- TOC entry 5198 (class 0 OID 0)
--- Dependencies: 241
--- Name: ticket_assignment_histories_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+-- Dependencies: 223
+-- Name: support_groups_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public.ticket_assignment_histories_id_seq', 2, true);
+SELECT pg_catalog.setval('public.support_groups_id_seq', 4, true);
 
 
 --
 -- TOC entry 5199 (class 0 OID 0)
+-- Dependencies: 241
+-- Name: ticket_assignment_histories_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public.ticket_assignment_histories_id_seq', 5, true);
+
+
+--
+-- TOC entry 5200 (class 0 OID 0)
 -- Dependencies: 237
 -- Name: ticket_attachments_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -2004,7 +2063,7 @@ SELECT pg_catalog.setval('public.ticket_attachments_id_seq', 6, true);
 
 
 --
--- TOC entry 5200 (class 0 OID 0)
+-- TOC entry 5201 (class 0 OID 0)
 -- Dependencies: 227
 -- Name: ticket_categories_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -2013,16 +2072,16 @@ SELECT pg_catalog.setval('public.ticket_categories_id_seq', 27, true);
 
 
 --
--- TOC entry 5201 (class 0 OID 0)
+-- TOC entry 5202 (class 0 OID 0)
 -- Dependencies: 235
 -- Name: ticket_comments_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public.ticket_comments_id_seq', 5, true);
+SELECT pg_catalog.setval('public.ticket_comments_id_seq', 8, true);
 
 
 --
--- TOC entry 5202 (class 0 OID 0)
+-- TOC entry 5203 (class 0 OID 0)
 -- Dependencies: 272
 -- Name: ticket_field_values_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -2031,7 +2090,7 @@ SELECT pg_catalog.setval('public.ticket_field_values_id_seq', 1, false);
 
 
 --
--- TOC entry 5203 (class 0 OID 0)
+-- TOC entry 5204 (class 0 OID 0)
 -- Dependencies: 229
 -- Name: ticket_priorities_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -2040,25 +2099,25 @@ SELECT pg_catalog.setval('public.ticket_priorities_id_seq', 8, true);
 
 
 --
--- TOC entry 5204 (class 0 OID 0)
+-- TOC entry 5205 (class 0 OID 0)
 -- Dependencies: 247
 -- Name: ticket_slas_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public.ticket_slas_id_seq', 5, true);
-
-
---
--- TOC entry 5205 (class 0 OID 0)
--- Dependencies: 239
--- Name: ticket_status_histories_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
---
-
-SELECT pg_catalog.setval('public.ticket_status_histories_id_seq', 1, true);
+SELECT pg_catalog.setval('public.ticket_slas_id_seq', 10, true);
 
 
 --
 -- TOC entry 5206 (class 0 OID 0)
+-- Dependencies: 239
+-- Name: ticket_status_histories_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public.ticket_status_histories_id_seq', 10, true);
+
+
+--
+-- TOC entry 5207 (class 0 OID 0)
 -- Dependencies: 231
 -- Name: ticket_statuses_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -2067,7 +2126,7 @@ SELECT pg_catalog.setval('public.ticket_statuses_id_seq', 10, true);
 
 
 --
--- TOC entry 5207 (class 0 OID 0)
+-- TOC entry 5208 (class 0 OID 0)
 -- Dependencies: 259
 -- Name: ticket_surveys_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -2076,7 +2135,7 @@ SELECT pg_catalog.setval('public.ticket_surveys_id_seq', 1, true);
 
 
 --
--- TOC entry 5208 (class 0 OID 0)
+-- TOC entry 5209 (class 0 OID 0)
 -- Dependencies: 243
 -- Name: ticket_worklogs_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
@@ -2085,21 +2144,21 @@ SELECT pg_catalog.setval('public.ticket_worklogs_id_seq', 2, true);
 
 
 --
--- TOC entry 5209 (class 0 OID 0)
+-- TOC entry 5210 (class 0 OID 0)
 -- Dependencies: 233
 -- Name: tickets_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public.tickets_id_seq', 7, true);
+SELECT pg_catalog.setval('public.tickets_id_seq', 13, true);
 
 
 --
--- TOC entry 5210 (class 0 OID 0)
+-- TOC entry 5211 (class 0 OID 0)
 -- Dependencies: 221
 -- Name: users_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public.users_id_seq', 4, true);
+SELECT pg_catalog.setval('public.users_id_seq', 11, true);
 
 
 --
@@ -2426,7 +2485,7 @@ CREATE INDEX personal_access_tokens_tokenable_idx ON public.personal_access_toke
 
 
 --
--- TOC entry 4938 (class 2606 OID 17562)
+-- TOC entry 4939 (class 2606 OID 17562)
 -- Name: asset_maintenances asset_maintenances_asset_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2435,7 +2494,7 @@ ALTER TABLE ONLY public.asset_maintenances
 
 
 --
--- TOC entry 4936 (class 2606 OID 17548)
+-- TOC entry 4937 (class 2606 OID 17548)
 -- Name: assets assets_assigned_user_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2444,7 +2503,7 @@ ALTER TABLE ONLY public.assets
 
 
 --
--- TOC entry 4937 (class 2606 OID 17543)
+-- TOC entry 4938 (class 2606 OID 17543)
 -- Name: assets assets_category_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2453,7 +2512,7 @@ ALTER TABLE ONLY public.assets
 
 
 --
--- TOC entry 4942 (class 2606 OID 17625)
+-- TOC entry 4943 (class 2606 OID 17625)
 -- Name: audit_logs audit_logs_action_by_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2462,7 +2521,7 @@ ALTER TABLE ONLY public.audit_logs
 
 
 --
--- TOC entry 4945 (class 2606 OID 17695)
+-- TOC entry 4946 (class 2606 OID 17695)
 -- Name: category_fields category_fields_category_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2471,7 +2530,16 @@ ALTER TABLE ONLY public.category_fields
 
 
 --
--- TOC entry 4939 (class 2606 OID 17578)
+-- TOC entry 4913 (class 2606 OID 24576)
+-- Name: ticket_categories fk_ticket_categories_support_group; Type: FK CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.ticket_categories
+    ADD CONSTRAINT fk_ticket_categories_support_group FOREIGN KEY (support_group_id) REFERENCES public.support_groups(id) ON DELETE SET NULL;
+
+
+--
+-- TOC entry 4940 (class 2606 OID 17578)
 -- Name: knowledge_articles knowledge_articles_author_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2480,7 +2548,7 @@ ALTER TABLE ONLY public.knowledge_articles
 
 
 --
--- TOC entry 4940 (class 2606 OID 17594)
+-- TOC entry 4941 (class 2606 OID 17594)
 -- Name: notifications notifications_user_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2489,7 +2557,7 @@ ALTER TABLE ONLY public.notifications
 
 
 --
--- TOC entry 4943 (class 2606 OID 17651)
+-- TOC entry 4944 (class 2606 OID 17651)
 -- Name: role_permissions role_permissions_permission_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2498,7 +2566,7 @@ ALTER TABLE ONLY public.role_permissions
 
 
 --
--- TOC entry 4944 (class 2606 OID 17646)
+-- TOC entry 4945 (class 2606 OID 17646)
 -- Name: role_permissions role_permissions_role_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2525,7 +2593,7 @@ ALTER TABLE ONLY public.support_group_members
 
 
 --
--- TOC entry 4928 (class 2606 OID 17469)
+-- TOC entry 4929 (class 2606 OID 17469)
 -- Name: ticket_assignment_histories ticket_assignment_histories_assigned_by_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2534,7 +2602,7 @@ ALTER TABLE ONLY public.ticket_assignment_histories
 
 
 --
--- TOC entry 4929 (class 2606 OID 17464)
+-- TOC entry 4930 (class 2606 OID 17464)
 -- Name: ticket_assignment_histories ticket_assignment_histories_new_assignee_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2543,7 +2611,7 @@ ALTER TABLE ONLY public.ticket_assignment_histories
 
 
 --
--- TOC entry 4930 (class 2606 OID 17459)
+-- TOC entry 4931 (class 2606 OID 17459)
 -- Name: ticket_assignment_histories ticket_assignment_histories_old_assignee_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2552,7 +2620,7 @@ ALTER TABLE ONLY public.ticket_assignment_histories
 
 
 --
--- TOC entry 4931 (class 2606 OID 17454)
+-- TOC entry 4932 (class 2606 OID 17454)
 -- Name: ticket_assignment_histories ticket_assignment_histories_ticket_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2561,7 +2629,7 @@ ALTER TABLE ONLY public.ticket_assignment_histories
 
 
 --
--- TOC entry 4922 (class 2606 OID 17408)
+-- TOC entry 4923 (class 2606 OID 17408)
 -- Name: ticket_attachments ticket_attachments_ticket_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2570,7 +2638,7 @@ ALTER TABLE ONLY public.ticket_attachments
 
 
 --
--- TOC entry 4923 (class 2606 OID 17413)
+-- TOC entry 4924 (class 2606 OID 17413)
 -- Name: ticket_attachments ticket_attachments_uploaded_by_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2579,7 +2647,7 @@ ALTER TABLE ONLY public.ticket_attachments
 
 
 --
--- TOC entry 4913 (class 2606 OID 17677)
+-- TOC entry 4914 (class 2606 OID 17677)
 -- Name: ticket_categories ticket_categories_parent_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2588,7 +2656,7 @@ ALTER TABLE ONLY public.ticket_categories
 
 
 --
--- TOC entry 4920 (class 2606 OID 17388)
+-- TOC entry 4921 (class 2606 OID 17388)
 -- Name: ticket_comments ticket_comments_ticket_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2597,7 +2665,7 @@ ALTER TABLE ONLY public.ticket_comments
 
 
 --
--- TOC entry 4921 (class 2606 OID 17393)
+-- TOC entry 4922 (class 2606 OID 17393)
 -- Name: ticket_comments ticket_comments_user_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2606,7 +2674,7 @@ ALTER TABLE ONLY public.ticket_comments
 
 
 --
--- TOC entry 4946 (class 2606 OID 17714)
+-- TOC entry 4947 (class 2606 OID 17714)
 -- Name: ticket_field_values ticket_field_values_category_field_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2615,7 +2683,7 @@ ALTER TABLE ONLY public.ticket_field_values
 
 
 --
--- TOC entry 4947 (class 2606 OID 17709)
+-- TOC entry 4948 (class 2606 OID 17709)
 -- Name: ticket_field_values ticket_field_values_ticket_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2624,7 +2692,7 @@ ALTER TABLE ONLY public.ticket_field_values
 
 
 --
--- TOC entry 4934 (class 2606 OID 17516)
+-- TOC entry 4935 (class 2606 OID 17516)
 -- Name: ticket_slas ticket_slas_sla_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2633,7 +2701,7 @@ ALTER TABLE ONLY public.ticket_slas
 
 
 --
--- TOC entry 4935 (class 2606 OID 17511)
+-- TOC entry 4936 (class 2606 OID 17511)
 -- Name: ticket_slas ticket_slas_ticket_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2642,7 +2710,7 @@ ALTER TABLE ONLY public.ticket_slas
 
 
 --
--- TOC entry 4924 (class 2606 OID 17441)
+-- TOC entry 4925 (class 2606 OID 17441)
 -- Name: ticket_status_histories ticket_status_histories_changed_by_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2651,7 +2719,7 @@ ALTER TABLE ONLY public.ticket_status_histories
 
 
 --
--- TOC entry 4925 (class 2606 OID 17436)
+-- TOC entry 4926 (class 2606 OID 17436)
 -- Name: ticket_status_histories ticket_status_histories_new_status_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2660,7 +2728,7 @@ ALTER TABLE ONLY public.ticket_status_histories
 
 
 --
--- TOC entry 4926 (class 2606 OID 17431)
+-- TOC entry 4927 (class 2606 OID 17431)
 -- Name: ticket_status_histories ticket_status_histories_old_status_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2669,7 +2737,7 @@ ALTER TABLE ONLY public.ticket_status_histories
 
 
 --
--- TOC entry 4927 (class 2606 OID 17426)
+-- TOC entry 4928 (class 2606 OID 17426)
 -- Name: ticket_status_histories ticket_status_histories_ticket_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2678,7 +2746,7 @@ ALTER TABLE ONLY public.ticket_status_histories
 
 
 --
--- TOC entry 4941 (class 2606 OID 17610)
+-- TOC entry 4942 (class 2606 OID 17610)
 -- Name: ticket_surveys ticket_surveys_ticket_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2687,7 +2755,7 @@ ALTER TABLE ONLY public.ticket_surveys
 
 
 --
--- TOC entry 4932 (class 2606 OID 17489)
+-- TOC entry 4933 (class 2606 OID 17489)
 -- Name: ticket_worklogs ticket_worklogs_engineer_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2696,7 +2764,7 @@ ALTER TABLE ONLY public.ticket_worklogs
 
 
 --
--- TOC entry 4933 (class 2606 OID 17484)
+-- TOC entry 4934 (class 2606 OID 17484)
 -- Name: ticket_worklogs ticket_worklogs_ticket_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2705,7 +2773,7 @@ ALTER TABLE ONLY public.ticket_worklogs
 
 
 --
--- TOC entry 4914 (class 2606 OID 17353)
+-- TOC entry 4915 (class 2606 OID 17353)
 -- Name: tickets tickets_assigned_to_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2714,7 +2782,7 @@ ALTER TABLE ONLY public.tickets
 
 
 --
--- TOC entry 4915 (class 2606 OID 17363)
+-- TOC entry 4916 (class 2606 OID 17363)
 -- Name: tickets tickets_category_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2723,7 +2791,7 @@ ALTER TABLE ONLY public.tickets
 
 
 --
--- TOC entry 4916 (class 2606 OID 17358)
+-- TOC entry 4917 (class 2606 OID 17358)
 -- Name: tickets tickets_group_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2732,7 +2800,7 @@ ALTER TABLE ONLY public.tickets
 
 
 --
--- TOC entry 4917 (class 2606 OID 17368)
+-- TOC entry 4918 (class 2606 OID 17368)
 -- Name: tickets tickets_priority_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2741,7 +2809,7 @@ ALTER TABLE ONLY public.tickets
 
 
 --
--- TOC entry 4918 (class 2606 OID 17348)
+-- TOC entry 4919 (class 2606 OID 17348)
 -- Name: tickets tickets_requester_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2750,7 +2818,7 @@ ALTER TABLE ONLY public.tickets
 
 
 --
--- TOC entry 4919 (class 2606 OID 17373)
+-- TOC entry 4920 (class 2606 OID 17373)
 -- Name: tickets tickets_status_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: postgres
 --
 
@@ -2776,11 +2844,11 @@ ALTER TABLE ONLY public.users
     ADD CONSTRAINT users_role_id_fkey FOREIGN KEY (role_id) REFERENCES public.roles(id);
 
 
--- Completed on 2026-08-24 07:17:47
+-- Completed on 2026-08-24 18:13:04
 
 --
 -- PostgreSQL database dump complete
 --
 
-\unrestrict P1U4hfshpPSWIeXbyG9XLQAu1PB6uoUoMw7zM6Mv6JBu4s17wZEhufpbsgfEAog
+\unrestrict 8iPXTML4MJ45Jrg5zwqbZUWn7tQXLSwMWgpagc0tzYImTbd7cxaFbephf5TTGMu
 
