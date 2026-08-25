@@ -18,6 +18,8 @@ use App\Http\Controllers\Api\DepartmentController;
 use App\Http\Controllers\Api\SlaController;
 use App\Http\Controllers\Api\TicketFieldController;
 use Illuminate\Support\Facades\DB;
+use App\Http\Controllers\Api\SybaseUserController;
+
 
 Route::get('/health', function () {
     return response()->json([
@@ -26,6 +28,13 @@ Route::get('/health', function () {
     ]);
 });
 
+
+
+// Route lama (PostgreSQL)
+Route::apiResource('users', UserController::class);
+
+// Route baru (Sybase)
+Route::apiResource('sybase-users', SybaseUserController::class);
 
 
 
