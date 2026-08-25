@@ -56,9 +56,11 @@ Route::put('/ticket-categories/{id}', [TicketCategoryController::class, 'update'
 Route::delete('/ticket-categories/{id}', [TicketCategoryController::class, 'destroy']);
 
 // === ROUTE TICKET FIELDS YANG KURANG ===
-Route::get('/ticket-fields', [TicketFieldController::class, 'index']);
-Route::post('/ticket-fields', [TicketFieldController::class, 'store']);
-
+Route::middleware('auth:sanctum')->group(function () {
+    Route::get('/ticket-fields', [TicketFieldController::class, 'index']);
+    Route::post('/ticket-fields', [TicketFieldController::class, 'store']);
+    Route::delete('/ticket-fields/{id}', [TicketFieldController::class, 'destroy']);
+});
 Route::middleware('auth:sanctum')->group(function () {
 
     Route::get(

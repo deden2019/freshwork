@@ -16,6 +16,7 @@ class CategoryField extends Model
         'field_type',
         'options',
         'is_required',
+        'placeholder',
         'order_index',
     ];
 

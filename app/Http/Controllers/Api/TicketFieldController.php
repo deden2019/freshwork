@@ -33,10 +33,24 @@ class TicketFieldController extends Controller
             'options'     => 'nullable|array',
             'is_required' => 'boolean',
             'order_index' => 'nullable|integer',
+            'placeholder' => 'nullable|string|max:255',
         ]);
 
         $field = CategoryField::create($validated);
 
         return response()->json($field, 201);
     }
+
+public function destroy($id)
+{
+    $field = CategoryField::find($id);
+    
+    if (!$field) {
+        return response()->json(['message' => 'Field tidak ditemukan'], 404);
+    }
+
+    $field->delete();
+    
+    return response()->json(['message' => 'Field kustom berhasil dihapus']);
+}
 }
