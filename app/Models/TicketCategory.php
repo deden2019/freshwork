@@ -32,4 +32,9 @@ class TicketCategory extends Model
     {
         return $this->hasMany(CategoryField::class, 'category_id')->orderBy('order_index', 'asc');
     }
+    // TAMBAHKAN INI (Agar withCount('tickets') di controller berjalan lancar)
+    public function tickets()
+    {
+        return $this->hasMany(Ticket::class, 'category_id');
+    }
 }

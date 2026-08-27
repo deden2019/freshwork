@@ -99,12 +99,13 @@ return [
             'sslmode' => env('DB_SSLMODE', 'prefer'),
         ],
 
-    // KONEKSI SYBASE (ADAPTIVE SERVER ANYWHERE)
+
     'sybase' => [
         'driver'   => 'odbc',
-        'dsn'      => 'pbmihc', // Sesuai nama DSN di ODBC Administrator Anda
-        'username' => 'api_cc',    // Sesuaikan user database Anda (biasanya dba)
-        'password' => 'nMDh36sd57JFs.*',       // Masukkan password database jika ada
+        'dsn'      => 'pbmihc',
+        'database' => 'rspb_srv',
+        'username' => env('DB_SYBASE_USERNAME', 'api_cc'),
+        'password' => env('DB_SYBASE_PASSWORD', 'nMDh36sd57JFs.*'),
     ],
 
         'sqlsrv' => [

@@ -46,4 +46,11 @@ class User extends Authenticatable
     {
         return $this->password_hash;
     }
+
+    // Tambahkan fungsi ini di dalam class User (App\Models\User)
+
+public function assignedTickets()
+{
+    return $this->hasMany(Ticket::class, 'assigned_to'); // Sesuaikan 'assigned_to' jika kolom foreign key di database Anda berbeda nama
+}
 }

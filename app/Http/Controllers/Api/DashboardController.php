@@ -47,13 +47,13 @@ class DashboardController extends Controller
             ? round(($slaOnTimeCount / $totalSlaCount) * 100, 1) 
             : 100;
 
-        // 5. Tren Bulanan (Masuk vs Selesai - 6 Bulan Terakhir)
+// 5. Tren Bulanan (Masuk vs Selesai - 6 Bulan Terakhir - PostgreSQL Compatible)
         $monthlyTrends = Ticket::select(
-            DB::raw("DATE_FORMAT(created_at, '%b %Y') as month"),
+            DB::raw("TO_CHAR(created_at, 'Mon YYYY') as month"),
             DB::raw("COUNT(*) as incoming"),
             DB::raw("SUM(CASE WHEN status_id IN (4, 5) THEN 1 ELSE 0 END) as resolved")
         )
-        ->groupBy('month')
+        ->groupBy(DB::raw("TO_CHAR(created_at, 'Mon YYYY')"))
         ->orderBy(DB::raw("MIN(created_at)"), 'asc')
         ->limit(6)
         ->get();
