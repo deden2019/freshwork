@@ -108,6 +108,7 @@ return [
         'password' => env('DB_SYBASE_PASSWORD', 'nMDh36sd57JFs.*'),
     ],
 
+
         'sqlsrv' => [
             'driver' => 'sqlsrv',
             'url' => env('DB_URL'),
